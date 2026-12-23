@@ -1,0 +1,338 @@
+{
+  "label": "Synthetic conformance fixtures, ICD 1.2. All hexadecimal fields use byte order as transmitted unless labeled internal.",
+  "ccm": [
+    {
+      "id": "C00",
+      "length": 0,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a00",
+      "aad": "",
+      "plaintext": "",
+      "ciphertext": "",
+      "tag": "53047a8e",
+      "tamperedTag": "53047a8f"
+    },
+    {
+      "id": "C01",
+      "length": 0,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a01",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "",
+      "ciphertext": "",
+      "tag": "1a92af24",
+      "tamperedTag": "1a92af25"
+    },
+    {
+      "id": "C02",
+      "length": 1,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a02",
+      "aad": "",
+      "plaintext": "00",
+      "ciphertext": "12",
+      "tag": "b4498acd",
+      "tamperedTag": "b4498acc"
+    },
+    {
+      "id": "C03",
+      "length": 1,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a03",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "00",
+      "ciphertext": "43",
+      "tag": "defaa081",
+      "tamperedTag": "defaa080"
+    },
+    {
+      "id": "C04",
+      "length": 15,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a04",
+      "aad": "",
+      "plaintext": "000102030405060708090a0b0c0d0e",
+      "ciphertext": "bf39986d5c092c76d64226fff6f711",
+      "tag": "6a79b9ec",
+      "tamperedTag": "6a79b9ed"
+    },
+    {
+      "id": "C05",
+      "length": 15,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a05",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "000102030405060708090a0b0c0d0e",
+      "ciphertext": "ce444a8debd761a497db8412ba9040",
+      "tag": "5cadc2ba",
+      "tamperedTag": "5cadc2bb"
+    },
+    {
+      "id": "C06",
+      "length": 16,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a06",
+      "aad": "",
+      "plaintext": "000102030405060708090a0b0c0d0e0f",
+      "ciphertext": "895eee207c8312b172d2d4b712bd2c1b",
+      "tag": "e33fa495",
+      "tamperedTag": "e33fa494"
+    },
+    {
+      "id": "C07",
+      "length": 16,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a07",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "000102030405060708090a0b0c0d0e0f",
+      "ciphertext": "50a1163313555165e457e2a469c84e67",
+      "tag": "59aac5ee",
+      "tamperedTag": "59aac5ef"
+    },
+    {
+      "id": "C08",
+      "length": 17,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a08",
+      "aad": "",
+      "plaintext": "000102030405060708090a0b0c0d0e0f10",
+      "ciphertext": "8dbb2d2986d8b0dd75e1eec7f8b9028448",
+      "tag": "a3b7b79c",
+      "tamperedTag": "a3b7b79d"
+    },
+    {
+      "id": "C09",
+      "length": 17,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a09",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "000102030405060708090a0b0c0d0e0f10",
+      "ciphertext": "eabe8ab71defb905218d35339ae7e1624e",
+      "tag": "ce4e63bc",
+      "tamperedTag": "ce4e63bd"
+    },
+    {
+      "id": "C10",
+      "length": 40,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a0a",
+      "aad": "",
+      "plaintext": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f2021222324252627",
+      "ciphertext": "3f0a5160eebea8f85df53c4f06ba190d319eba83b2020bc48da9e0ffbd15aa155f41b101c8fa2ce3",
+      "tag": "f0fc26d3",
+      "tamperedTag": "f0fc26d2"
+    },
+    {
+      "id": "C11",
+      "length": 40,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a0b",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f2021222324252627",
+      "ciphertext": "155cf8be4e99771874bc78819f0760fa59e0ac944595c197392dc4e99fdbbf60f7ed443dc75eb4bd",
+      "tag": "f97e8efe",
+      "tamperedTag": "f97e8eff"
+    },
+    {
+      "id": "C12",
+      "length": 256,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a0c",
+      "aad": "",
+      "plaintext": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "ciphertext": "5469eed90cfeb15c0d82ca8014c243bb0738ab0959ae8e3ccb9bccb936cccc571028f87041e5c8f8aa57f7af41d6f096c48ef9a172cd657091570328f887154852688b70ba8d208cc57bd5ef9b26dc1b1af2efda93934036b84b0b6002550c92a4b1643764909c79410970a6a3210d8e06f15614ab50ad95ebfe4577c1849b2766c94c689ef10c512a871d98af9a9ae9506e5cb2430e0f7794f436cda79bf3c7aee1f5a28366ecfef99d1287622819933b8e6d758aa0e3a2e4d3ee2b76562f155a6a3c881ddf9bfd01aadf914d2ac5805c0741bd42e3860fb46b75bda169c50376f429c03bef29a45b49595dde45a35795aae036f97484b4b1889c3bf58a4d3e",
+      "tag": "6c8aa725",
+      "tamperedTag": "6c8aa724"
+    },
+    {
+      "id": "C13",
+      "length": 256,
+      "key": "000102030405060708090a0b0c0d0e0f",
+      "nonce": "101112131415161718191a0d",
+      "aad": "a0a1a2a3a4a5a6a7",
+      "plaintext": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "ciphertext": "be5c96cbcfef77f12a468eba29aaddc55e4c7d3055db18c724b0815cd7a2302b52bda68235a3d2e80fa9741aa02b782bbab95d50552db47927389af964603512d7a3dd67e3ad1e4661466bdc49842efea43e2c52229f6de218737d6c26406f7c252da31d07cda8cd00c1f4e46d2564daccaac1e7b781d0a71c070beffdec54ef9340b3340725e35cc245ef6c21527e24bc447492cb8987d0f17f3c3fd722b2680530affecaa9cfcb462c5ed6e0c1bc92ec8d8130fa0b4bf6c7aaeecca403122703a1516dc883bed87b10f0eecb5a69d85963c55b181fd899dc40dad7a9a4ca366aeb6581aa60b964edf9b09548347d60627cecfd51bc6fb0b22a69a4ddf32935",
+      "tag": "3653cb59",
+      "tamperedTag": "3653cb58"
+    }
+  ],
+  "existingLogin": {
+    "token": "202122232425262728292a2b",
+    "random": "10203040",
+    "workingKey": "300112632425262728292a2b",
+    "control": "00bc43cd",
+    "challenge": "d64f8372",
+    "centralPlain": "09acbf93",
+    "centralWire": "ca0bca18",
+    "devicePlain": "c9589a36",
+    "deviceWire": "0affefbd"
+  },
+  "battery": [
+    {
+      "mean": 0,
+      "le": "0000",
+      "percent": 0,
+      "wire": "00"
+    },
+    {
+      "mean": 1135,
+      "le": "6f04",
+      "percent": 0,
+      "wire": "00"
+    },
+    {
+      "mean": 1136,
+      "le": "7004",
+      "percent": 0,
+      "wire": "00"
+    },
+    {
+      "mean": 1137,
+      "le": "7104",
+      "percent": 0,
+      "wire": "00"
+    },
+    {
+      "mean": 1192,
+      "le": "a804",
+      "percent": 1,
+      "wire": "01"
+    },
+    {
+      "mean": 1248,
+      "le": "e004",
+      "percent": 2,
+      "wire": "02"
+    },
+    {
+      "mean": 1304,
+      "le": "1805",
+      "percent": 3,
+      "wire": "03"
+    },
+    {
+      "mean": 1359,
+      "le": "4f05",
+      "percent": 3,
+      "wire": "03"
+    },
+    {
+      "mean": 1360,
+      "le": "5005",
+      "percent": 4,
+      "wire": "04"
+    },
+    {
+      "mean": 1361,
+      "le": "5105",
+      "percent": 4,
+      "wire": "04"
+    },
+    {
+      "mean": 1416,
+      "le": "8805",
+      "percent": 10,
+      "wire": "0a"
+    },
+    {
+      "mean": 1461,
+      "le": "b505",
+      "percent": 14,
+      "wire": "0e"
+    },
+    {
+      "mean": 1462,
+      "le": "b605",
+      "percent": 14,
+      "wire": "0e"
+    },
+    {
+      "mean": 1472,
+      "le": "c005",
+      "percent": 16,
+      "wire": "10"
+    },
+    {
+      "mean": 1583,
+      "le": "2f06",
+      "percent": 27,
+      "wire": "1b"
+    },
+    {
+      "mean": 1584,
+      "le": "3006",
+      "percent": 28,
+      "wire": "1c"
+    },
+    {
+      "mean": 1585,
+      "le": "3106",
+      "percent": 28,
+      "wire": "1c"
+    },
+    {
+      "mean": 1644,
+      "le": "6c06",
+      "percent": 63,
+      "wire": "3f"
+    },
+    {
+      "mean": 1704,
+      "le": "a806",
+      "percent": 99,
+      "wire": "63"
+    },
+    {
+      "mean": 1705,
+      "le": "a906",
+      "percent": 100,
+      "wire": "64"
+    },
+    {
+      "mean": 1706,
+      "le": "aa06",
+      "percent": 100,
+      "wire": "64"
+    },
+    {
+      "mean": 2047,
+      "le": "ff07",
+      "percent": 100,
+      "wire": "64"
+    }
+  ],
+  "system": [
+    {
+      "model": "o2",
+      "request": "00",
+      "response": "000102"
+    },
+    {
+      "model": "o2",
+      "request": "02",
+      "response": "020a322e302e315f30303630"
+    },
+    {
+      "model": "t8",
+      "request": "00",
+      "response": "000102"
+    },
+    {
+      "model": "t8",
+      "request": "02",
+      "response": "020a322e302e315f30303231"
+    }
+  ],
+  "rxfer": {
+    "start": "000000000300",
+    "ready": "00000101",
+    "missing": "000001050200",
+    "success": "00000100",
+    "frames": [
+      "0100000102030405060708090a0b0c0d0e0f1011",
+      "020012131415161718191a1b1c1d1e1f20212223",
+      "030024252627"
+    ],
+    "payload": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f2021222324252627"
+  }
+}

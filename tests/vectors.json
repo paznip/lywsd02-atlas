@@ -1,0 +1,644 @@
+{
+  "about": "Synthetic interoperability fixtures only. Hexadecimal byte strings. No live credentials.",
+  "samples": [
+    {
+      "test": "live",
+      "model": "t1",
+      "hex": "c40932",
+      "expected": [
+        25.0,
+        50,
+        null
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t1",
+      "hex": "0cfe00",
+      "expected": [
+        -5.0,
+        0,
+        null
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t1",
+      "hex": "000000",
+      "expected": [
+        0.0,
+        0,
+        null
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t1",
+      "hex": "0080ff",
+      "expected": [
+        -327.68,
+        255,
+        null
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t1",
+      "hex": "ff7f64",
+      "expected": [
+        327.67,
+        100,
+        null
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t1",
+      "hex": "2a00000003000000",
+      "expected": [
+        42,
+        3,
+        40
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t1",
+      "hex": "0000000000000000",
+      "expected": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t1",
+      "hex": "0000000001000000",
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t1",
+      "hex": "0200000005000000",
+      "expected": [
+        2,
+        5,
+        4294967294
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t1",
+      "hex": "2800000000f15365eb0041ccff1c",
+      "expected": [
+        40,
+        1700000000,
+        2.35,
+        65,
+        -0.52,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t1",
+      "hex": "2900000010ff5365ef0041ceff1c",
+      "expected": [
+        41,
+        1700003600,
+        2.39,
+        65,
+        -0.5,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t1",
+      "hex": "ffffffff000000800a0041ffff1c",
+      "expected": [
+        4294967295,
+        2147483648,
+        0.1,
+        65,
+        -0.01,
+        28
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t1",
+      "hex": "00f15365f4",
+      "expected": [
+        1700000000,
+        -720
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t1",
+      "hex": "00f1536500",
+      "expected": [
+        1700000000,
+        0
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t1",
+      "hex": "00f1536508",
+      "expected": [
+        1700000000,
+        480
+      ]
+    },
+    {
+      "test": "cursor",
+      "model": "t1",
+      "hex": "00000000",
+      "expected": 0
+    },
+    {
+      "test": "cursor",
+      "model": "t1",
+      "hex": "2a000000",
+      "expected": 42
+    },
+    {
+      "test": "cursor",
+      "model": "t1",
+      "hex": "00000080",
+      "expected": 2147483648
+    },
+    {
+      "test": "cursor",
+      "model": "t1",
+      "hex": "ffffffff",
+      "expected": 4294967295
+    },
+    {
+      "test": "live",
+      "model": "o2",
+      "hex": "c40932d20a",
+      "expected": [
+        25.0,
+        50,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "o2",
+      "hex": "0cfe00d20a",
+      "expected": [
+        -5.0,
+        0,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "o2",
+      "hex": "000000d20a",
+      "expected": [
+        0.0,
+        0,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "o2",
+      "hex": "0080ffd20a",
+      "expected": [
+        -327.68,
+        255,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "o2",
+      "hex": "ff7f64d20a",
+      "expected": [
+        327.67,
+        100,
+        2770
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "o2",
+      "hex": "2a00000003000000",
+      "expected": [
+        42,
+        3,
+        40
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "o2",
+      "hex": "0000000000000000",
+      "expected": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "o2",
+      "hex": "0000000001000000",
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "o2",
+      "hex": "0200000005000000",
+      "expected": [
+        2,
+        5,
+        4294967294
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "o2",
+      "hex": "2800000000f15365eb0041ccff1c",
+      "expected": [
+        40,
+        1700000000,
+        23.5,
+        65,
+        -5.2,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "o2",
+      "hex": "2900000010ff5365ef0041ceff1c",
+      "expected": [
+        41,
+        1700003600,
+        23.9,
+        65,
+        -5.0,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "o2",
+      "hex": "ffffffff000000800a0041ffff1c",
+      "expected": [
+        4294967295,
+        2147483648,
+        1.0,
+        65,
+        -0.1,
+        28
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "o2",
+      "hex": "00f15365fdfe",
+      "expected": [
+        1700000000,
+        -210
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "o2",
+      "hex": "00f1536500fe",
+      "expected": [
+        1700000000,
+        -30
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "o2",
+      "hex": "00f153650000",
+      "expected": [
+        1700000000,
+        0
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "o2",
+      "hex": "00f153650503",
+      "expected": [
+        1700000000,
+        345
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "o2",
+      "hex": "00f153650e00",
+      "expected": [
+        1700000000,
+        840
+      ]
+    },
+    {
+      "test": "cursor",
+      "model": "o2",
+      "hex": "00000000",
+      "expected": 0
+    },
+    {
+      "test": "cursor",
+      "model": "o2",
+      "hex": "2a000000",
+      "expected": 42
+    },
+    {
+      "test": "cursor",
+      "model": "o2",
+      "hex": "00000080",
+      "expected": 2147483648
+    },
+    {
+      "test": "cursor",
+      "model": "o2",
+      "hex": "ffffffff",
+      "expected": 4294967295
+    },
+    {
+      "test": "live",
+      "model": "t8",
+      "hex": "c40932d20a",
+      "expected": [
+        25.0,
+        50,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t8",
+      "hex": "0cfe00d20a",
+      "expected": [
+        -5.0,
+        0,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t8",
+      "hex": "000000d20a",
+      "expected": [
+        0.0,
+        0,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t8",
+      "hex": "0080ffd20a",
+      "expected": [
+        -327.68,
+        255,
+        2770
+      ]
+    },
+    {
+      "test": "live",
+      "model": "t8",
+      "hex": "ff7f64d20a",
+      "expected": [
+        327.67,
+        100,
+        2770
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t8",
+      "hex": "2a00000003000000",
+      "expected": [
+        42,
+        3,
+        40
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t8",
+      "hex": "0000000000000000",
+      "expected": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t8",
+      "hex": "0000000001000000",
+      "expected": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "test": "bounds",
+      "model": "t8",
+      "hex": "0200000005000000",
+      "expected": [
+        2,
+        5,
+        4294967294
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t8",
+      "hex": "2800000000f15365eb0041ccff1c",
+      "expected": [
+        40,
+        1700000000,
+        23.5,
+        65,
+        -5.2,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t8",
+      "hex": "2900000010ff5365ef0041ceff1c",
+      "expected": [
+        41,
+        1700003600,
+        23.9,
+        65,
+        -5.0,
+        28
+      ]
+    },
+    {
+      "test": "stream",
+      "model": "t8",
+      "hex": "ffffffff000000800a0041ffff1c",
+      "expected": [
+        4294967295,
+        2147483648,
+        1.0,
+        65,
+        -0.1,
+        28
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t8",
+      "hex": "00f15365fdfe",
+      "expected": [
+        1700000000,
+        -210
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t8",
+      "hex": "00f1536500fe",
+      "expected": [
+        1700000000,
+        -30
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t8",
+      "hex": "00f153650000",
+      "expected": [
+        1700000000,
+        0
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t8",
+      "hex": "00f153650503",
+      "expected": [
+        1700000000,
+        345
+      ]
+    },
+    {
+      "test": "clock",
+      "model": "t8",
+      "hex": "00f153650e00",
+      "expected": [
+        1700000000,
+        840
+      ]
+    },
+    {
+      "test": "cursor",
+      "model": "t8",
+      "hex": "00000000",
+      "expected": 0
+    },
+    {
+      "test": "cursor",
+      "model": "t8",
+      "hex": "2a000000",
+      "expected": 42
+    },
+    {
+      "test": "cursor",
+      "model": "t8",
+      "hex": "00000080",
+      "expected": 2147483648
+    },
+    {
+      "test": "cursor",
+      "model": "t8",
+      "hex": "ffffffff",
+      "expected": 4294967295
+    },
+    {
+      "test": "limits",
+      "model": "o2",
+      "hex": "8c0a6c075514",
+      "expected": [
+        27,
+        19,
+        85,
+        20
+      ]
+    },
+    {
+      "test": "limitsWrite",
+      "model": "o2",
+      "hex": "0e01be003232",
+      "expected": [
+        27,
+        19,
+        50
+      ]
+    },
+    {
+      "test": "limits",
+      "model": "t8",
+      "hex": "8c0a6c075514",
+      "expected": [
+        27,
+        19,
+        85,
+        20
+      ]
+    },
+    {
+      "test": "limitsWrite",
+      "model": "t8",
+      "hex": "0e01be003232",
+      "expected": [
+        27,
+        19,
+        50
+      ]
+    }
+  ],
+  "login": {
+    "token": "0102030405060708090a0b0c",
+    "appRandom": "101112131415161718191a1b1c1d1e1f",
+    "deviceRandom": "202122232425262728292a2b2c2d2e2f",
+    "okm": "13b1bdd213cff480dcb1cb2e06a19756d0eaa58419c2cec8d7bbc7d35eecd3dc20465160667a1952748226f5c4c8a0ccdd81f5c9f5c8ba183680f3400bd6f092",
+    "deviceProof": "67a833ccc2371c9d2ef869c19282e8ef33298bd114349e7737d66dd7bb039bca",
+    "appProof": "921783f7688aa691a7a68702de2cb4afe03ca9b494caebdfaef39c35c2e8ab13",
+    "plain": "05200100f0",
+    "appCounter1": "0100d27058e7295a494070",
+    "deviceCounter1": "0100c9ac573977a1816c1d",
+    "deviceCounter65536": "0000c686c2efa1c1655fcf"
+  },
+  "setup": {
+    "secret": "6162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f80",
+    "oob": "00000000000000000000000000000000",
+    "okm": "db1d6198d4cae4450c22d99e25ca1e0c031b7ecc92e89c6bd337354d0cd11986a9a0f903d02fe9740f9502ba4d37223d078cf342a6a20b50a9fdbeace9e42249",
+    "nonce": "101112131415161718191a1b",
+    "aad": "6465764944",
+    "did": "00000000000000626c742e332e6578616d706c65",
+    "protectedDid": "ebf4124b27f5e7cf3e0df08f440fac8927bb59ebcb93f716"
+  }
+}
