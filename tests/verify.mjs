@@ -4,7 +4,7 @@
 import {readFileSync} from 'node:fs';
 import {createCipheriv,createDecipheriv,hkdfSync,createHmac} from 'node:crypto';
 import assert from 'node:assert/strict';
-import * as w from './wire.mjs';
+import * as w from '../src/wire.mjs';
 const load=s=>JSON.parse(readFileSync(new URL(s,import.meta.url),'utf8'));
 const {samples,login:l,setup:u}=load('./vectors.json');
 let checks=0;
